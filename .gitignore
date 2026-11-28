@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 本書のノートブックが実行時に作るファイル（ch02_simulator を実行すれば再生成される）
+*.pkl
+notebooks/fig/
+notebooks/data/
